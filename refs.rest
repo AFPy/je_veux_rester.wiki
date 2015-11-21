@@ -1,11 +1,14 @@
 ===============================
 Références, sur rest, et autres
 ===============================
+En vrac: 
+=============
+Quick-ref (mon cheat sheet de base) http://docutils.sourceforge.net/docs/user/rst/quickref.html
 
 Données par Rémy:
 =================
-[0] http://docs.getpelican.com/
-[1] http://sphinx-doc.org/
+:Pelican: http://docs.getpelican.com/
+:8ball: Sphinx: http://sphinx-doc.org/
 [2] https://moinmo.in/
 [3] http://trac.edgewall.org/wiki
 [4] https://plone.org/documentation/glossary/rest
