@@ -8,10 +8,10 @@ Quick-ref (mon cheat sheet de base) http://docutils.sourceforge.net/docs/user/rs
 Données par Rémy:
 =================
 :Pelican: http://docs.getpelican.com/
-:8ball: Sphinx: http://sphinx-doc.org/
-[2] https://moinmo.in/
-[3] http://trac.edgewall.org/wiki
-[4] https://plone.org/documentation/glossary/rest
-[5] https://www.notex.ch/
-[6] http://rst.ninjs.org/
+:Sphinx: http://sphinx-doc.org/
+:moinmoin: https://moinmo.in/
+:trac: http://trac.edgewall.org/wiki
+:plone: https://plone.org/documentation/glossary/rest
+:notex: https://www.notex.ch/
+:ninjs: http://rst.ninjs.org/
 
