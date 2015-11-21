@@ -1,0 +1,14 @@
+===============================
+Références, sur rest, et autres
+===============================
+
+Données par Rémy:
+=================
+[0] http://docs.getpelican.com/
+[1] http://sphinx-doc.org/
+[2] https://moinmo.in/
+[3] http://trac.edgewall.org/wiki
+[4] https://plone.org/documentation/glossary/rest
+[5] https://www.notex.ch/
+[6] http://rst.ninjs.org/
+
