@@ -1,12 +1,15 @@
 ===============================
 Références, sur rest, et autres
 ===============================
+
 En vrac: 
 =============
-Quick-ref (mon cheat sheet de base) http://docutils.sourceforge.net/docs/user/rst/quickref.html
+Quick-ref (mon cheat sheet de base)
+http://docutils.sourceforge.net/docs/user/rst/quickref.html
 
 Données par Rémy:
 =================
+
 :Pelican: http://docs.getpelican.com/
 :Sphinx: http://sphinx-doc.org/
 :moinmoin: https://moinmo.in/
