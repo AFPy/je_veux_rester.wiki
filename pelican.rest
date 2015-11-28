@@ -1,0 +1,72 @@
+=========
+ Pelican
+=========
+Le projet je_veux_rester n'est pas encore au milieu du gué, mais
+plutôt dans les affres de la naissance.
+
+En cours de route, je découvre *ou plutôt redécouvre* Pelican_:
+système de blog statique, naturellement couplable à un repo git ou
+autre, de sorte que la publication se fait par un simple push.
+
+
+Ça en fait un outil réservé aux geeks. Mais si les fabricants de
+pelleteuse s'étaient donné pour contrainte que leurs engins puissent
+être conduits par des enfants de 8 ans, après 2h de formation, ils
+auraient pas fait grand chose.
+
+Les développements à venir de je_veux_rester doivent impérativement
+s'appuyer sur un blog: fournir un support à la discussion de tel ou
+tel aspect, **donc** une aide à la décision éclairée par la
+communauté, mais aussi fournir à ceux qui débarquent, je veux dire qui
+s'intéressent au sujet des années plus tard, les moyens de comprendre
+comment et pourquoi telle voie a été prise.
+
+Le blog me parait un support intéressant pour d'autres aspects de
+l'Afpy_. Le langage python est le lieu d'un foisonnement de techniques
+qui s'entremêlent, se complètent, se contredisent. pypy, wsgi,
+virtualenv, n'en jetez plus. Des paquets de la lib standard se
+trouvent concurrencés par des paquets plus légers, mieux foutus (je
+viens par exemple de découvrir click!)
+
+À mes yeux, l'une des missions de l'Afpy_ devrait être d'organiser le
+débat autour de ces techniques. **et** on ne veut pas de débat type
+télé, ou celui qui a la plus grosse voix a raison, où il faut rendre
+l'antenne au bout d'1/2h. On veut des arguments solides, de la
+lisibilité, de la bonne foi *ou du moins pas trop de mauvaise foi
+(:-)*, **pouvoir répondre un an plus tard!**. Quelle forme? le blog,
+le blog, le blog vous dis-je!
+
+Je_veux_rester ne serait donc pas le seul sujet digne d'intérêt!
+
+Je voudrais donc, en pratique, mettre en oeuvre un blog:
+
+- qui soit la branche blog de Je_veux_rester
+- centré sur restructuredtext,
+- discutant les problèmes, proposant les solutions, donnant les infos.
+- ouvert aux membres de l'Afpy_
+- dont les sources soient gérés sous github, sur Je_veux_rester
+- qui soit publié par exemple en http://JeVeuxRester.afpy.org.
+
+Ça implique un peu de boulot d'automatisation, dont je me sens
+capable.
+Ça implique aussi
+
+- l'accord du cd Afpy_.
+- les credentials nécessaires pour faire l'upload régulier des données.
+- peut être une entrée cron sur les serveurs Afpy_ pour ces uploads
+  (histoire de ne pas trop éparpiller les bout de code pour faire
+  vivre tout ça.)
+
+Pélican présente un défaut à mes yeux, il ne permet pas de gérer les
+réponses aux articles. Sans réponse, le débat est un peu pauvre. La
+réponse est possible via disqus (sic), solution peu satisfaisante
+éthiquement.
+
+En attendant, cet article est accroché sur le blog de Je_veux_rester,
+ou chacun peut répondre, et ... j'y compte bien!
+
+
+.. _Pelican: http://blog.getpelican.com
+
+
+.. _Afpy: http://www.afpy.org
